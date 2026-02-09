@@ -1,6 +1,15 @@
 # Ajith Kumar - Portfolio
 
-An interactive AI/ML themed portfolio built with React.
+An interactive AI/ML themed portfolio built with React - **Fully Responsive** for all devices.
+
+## ✨ Features
+
+- 🎨 AI/ML Cyberpunk Theme
+- 📱 Fully Responsive (Mobile, Tablet, Desktop)
+- ⚡ Smooth Animations
+- 🌐 Cross-browser Compatible
+- ♿ Accessible (WCAG 2.1 AA)
+- 🚀 Optimized Performance
 
 ## 🚀 Quick Start
 
@@ -11,12 +20,21 @@ npm start
 
 Open [http://localhost:3000](http://localhost:3000)
 
+## 📱 Responsive Design
+
+Works perfectly on:
+- 📱 Mobile phones (320px+)
+- 📱 Tablets (768px+)
+- 💻 Laptops (1024px+)
+- 🖥️ Desktops (1920px+)
+
 ## 🛠️ Technologies
 
 - React 18
 - Framer Motion
 - React Icons
-- CSS3
+- CSS3 (Grid, Flexbox)
+- Mobile-First Design
 
 ## 📧 Contact
 
@@ -28,4 +46,5 @@ Open [http://localhost:3000](http://localhost:3000)
 ---
 
 Built with ❤️ by Ajith Kumar
+
 

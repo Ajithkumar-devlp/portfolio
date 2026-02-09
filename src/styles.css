@@ -1352,3 +1352,604 @@
   font-size: 0.95rem;
   font-family: 'Courier New', monospace;
 }
+
+
+/* ========================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   Mobile First Approach
+   ======================================== */
+
+/* ========== MOBILE LANDSCAPE & SMALL TABLETS (576px - 768px) ========== */
+@media (max-width: 768px) {
+  /* Navbar Mobile */
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    flex-direction: column;
+    background: rgba(10, 14, 39, 0.98);
+    width: 250px;
+    padding: 30px;
+    border-radius: 10px 0 0 10px;
+    box-shadow: -5px 0 20px rgba(0, 255, 255, 0.3);
+    transition: right 0.3s ease;
+    border: 1px solid rgba(0, 255, 255, 0.2);
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .nav-menu .nav-item {
+    color: #00ffff;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hamburger span {
+    background: #00ffff;
+  }
+
+  /* Hero Mobile */
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .hero-image-container {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 280px;
+    padding: 12px 30px;
+    font-size: 0.95rem;
+  }
+
+  .hero-social {
+    gap: 15px;
+  }
+
+  .hero-social a {
+    width: 45px;
+    height: 45px;
+    font-size: 1.3rem;
+  }
+
+  /* About Mobile */
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-info {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+  }
+
+  /* Experience Mobile */
+  .timeline::before {
+    left: 30px;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-content,
+  .timeline-item:nth-child(even) .timeline-content {
+    margin: 0;
+    padding: 25px 25px 25px 70px;
+    text-align: left;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-icon,
+  .timeline-item:nth-child(even) .timeline-icon {
+    left: 0;
+    right: auto;
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-meta {
+    justify-content: flex-start;
+  }
+
+  .timeline-meta {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+
+  .timeline-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .timeline-content h4 {
+    font-size: 1rem;
+  }
+
+  .timeline-item:nth-child(odd) .responsibilities li {
+    padding-left: 25px;
+    padding-right: 0;
+  }
+
+  .timeline-item:nth-child(odd) .responsibilities li::before {
+    left: 0;
+    right: auto;
+  }
+
+  .responsibilities li {
+    font-size: 0.9rem;
+    padding: 8px 0;
+  }
+
+  /* Projects Mobile */
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+
+  .project-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 2rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .project-modal {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+
+  .modal-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 2.5rem;
+  }
+
+  .project-modal h2 {
+    font-size: 1.5rem;
+  }
+
+  .project-modal p {
+    font-size: 1rem;
+  }
+
+  /* Skills Mobile */
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .technical-skills h3,
+  .soft-skills h3,
+  .tools-section h3 {
+    font-size: 1.5rem;
+  }
+
+  .other-skills {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .soft-skills-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .skill-item {
+    padding: 20px;
+  }
+
+  .skill-name {
+    font-size: 1rem;
+  }
+
+  .skill-icon {
+    font-size: 1.5rem;
+  }
+
+  /* Achievements Mobile */
+  .achievements-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .achievement-card {
+    padding: 30px 25px;
+  }
+
+  .achievement-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 2.5rem;
+  }
+
+  .achievement-card h3 {
+    font-size: 1.3rem;
+  }
+
+  /* Contact Mobile */
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-info h3 {
+    font-size: 2rem;
+  }
+
+  .contact-info > p {
+    font-size: 1rem;
+  }
+
+  .contact-form {
+    padding: 30px 20px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 12px 15px;
+    font-size: 0.95rem;
+  }
+
+  .submit-btn {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  /* Footer Mobile */
+  .footer-logo {
+    font-size: 2rem;
+  }
+
+  .footer-text {
+    font-size: 1rem;
+  }
+
+  .footer-social {
+    gap: 15px;
+  }
+
+  .footer-social a {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+/* ========== SMALL MOBILE (max 480px) ========== */
+@media (max-width: 480px) {
+  /* Hero Extra Small */
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .hero-description {
+    font-size: 0.9rem;
+  }
+
+  .hero-image-container {
+    width: 120px;
+    height: 120px;
+  }
+
+  .btn {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+
+  /* Section Titles */
+  .section-title {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+
+  /* Timeline Extra Small */
+  .timeline-content {
+    padding: 20px 20px 20px 60px;
+  }
+
+  .timeline-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .timeline-content h4 {
+    font-size: 0.95rem;
+  }
+
+  /* Projects Extra Small */
+  .project-card {
+    padding: 20px;
+  }
+
+  .project-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .tech-tag {
+    font-size: 0.75rem;
+    padding: 4px 12px;
+  }
+
+  /* Contact Extra Small */
+  .contact-info h3 {
+    font-size: 1.8rem;
+  }
+
+  .contact-item {
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-icon {
+    font-size: 1.8rem;
+  }
+
+  /* Footer Extra Small */
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-logo {
+    font-size: 1.8rem;
+  }
+}
+
+/* ========== TABLETS (768px - 1024px) ========== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Hero Tablet */
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.3rem;
+  }
+
+  .hero-image-container {
+    width: 180px;
+    height: 180px;
+  }
+
+  /* About Tablet */
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .about-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Projects Tablet */
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  /* Skills Tablet */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .other-skills {
+    grid-template-columns: 1fr;
+  }
+
+  /* Achievements Tablet */
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Contact Tablet */
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
+
+/* ========== LARGE TABLETS & SMALL DESKTOPS (1024px - 1200px) ========== */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .container {
+    max-width: 1000px;
+  }
+
+  /* Projects */
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Skills */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Achievements */
+  .achievements-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ========== EXTRA LARGE SCREENS (min 1400px) ========== */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1300px;
+  }
+
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.8rem;
+  }
+
+  .section-title {
+    font-size: 3.5rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .achievements-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ========== LANDSCAPE ORIENTATION ========== */
+@media (max-height: 600px) and (orientation: landscape) {
+  section {
+    min-height: auto;
+    padding: 60px 20px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 100px 20px 60px;
+  }
+
+  .hero-image-container {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 15px;
+  }
+
+  .hero-description {
+    margin-bottom: 25px;
+  }
+
+  .hero-buttons {
+    margin-bottom: 25px;
+  }
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+  .navbar,
+  .hamburger,
+  .hero-buttons,
+  .hero-social,
+  .contact-form,
+  .footer-social {
+    display: none;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  section {
+    page-break-inside: avoid;
+    min-height: auto;
+  }
+
+  .hero-title,
+  .section-title,
+  .gradient-text {
+    color: black !important;
+    -webkit-text-fill-color: black !important;
+  }
+}
+
+/* ========== ACCESSIBILITY - REDUCED MOTION ========== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  body::after {
+    animation: none;
+  }
+
+  .hero-image-ring {
+    animation: none;
+  }
+
+  .skill-progress::after {
+    animation: none;
+  }
+}
+
+/* ========== TOUCH DEVICE OPTIMIZATIONS ========== */
+@media (hover: none) and (pointer: coarse) {
+  /* Larger touch targets */
+  .nav-item {
+    padding: 12px 20px;
+  }
+
+  .btn {
+    padding: 15px 40px;
+    min-height: 48px;
+  }
+
+  .hero-social a {
+    width: 55px;
+    height: 55px;
+  }
+
+  .footer-social a {
+    width: 50px;
+    height: 50px;
+  }
+
+  /* Remove hover effects on touch devices */
+  .project-card:hover,
+  .skill-item:hover,
+  .achievement-card:hover {
+    transform: none;
+  }
+}
