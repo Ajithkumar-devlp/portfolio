@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaPython, FaDatabase, FaChartBar, FaBrain, FaCode, FaComments } from 'react-icons/fa';
+import { FaPython, FaChartBar, FaBrain, FaCode, FaComments } from 'react-icons/fa';
 
 const Skills = () => {
   const technicalSkills = [
